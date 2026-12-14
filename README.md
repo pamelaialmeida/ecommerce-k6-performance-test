@@ -95,6 +95,8 @@ A documentação dos endpoints (Swagger) fica em `http://localhost:3000/api-docs
 ecommerce-k6-performance-test/
 ├── config/
 │   └── config.js              Configuração de variáveis de ambiente e credenciais do admin
+├── documentacao/
+│   └── relatorios/            Relatórios HTML e resultados do terminal das execuções dos testes
 ├── helpers/
 │   └── data-generator.js      Funções helper para geração de dados únicos para os cadastros
 ├── metrics/
