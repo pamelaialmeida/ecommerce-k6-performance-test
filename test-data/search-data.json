@@ -1,0 +1,10 @@
+[
+ { "product": "notebook", "category": "Electronics" },
+ { "product": "smartphone", "category": "Computers" },
+ { "product": "headphone", "category": "Smartphones" },
+ { "product": "keyboard", "category": "Gaming" },
+ { "product": "monitor", "category": "Books" },
+ { "product": "cadeira", "category": "Home" },
+ { "product": "camera", "category": "Audio" },
+ { "product": "shoes", "category": "Fashion" }
+]
